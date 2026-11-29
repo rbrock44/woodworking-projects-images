@@ -1,23 +1,26 @@
 # Woodworking Projects Images
 
 > This repo's purpose is to hold all of my wood working images. <br/>
-> [LIVE - Woodworking Projects Website](https://woodworking-projects.ryan-brock.com/)
+> [Live - Woodworking Projects](https://woodworking-projects.ryan-brock.com/)
+
+---
 
 ## Table of Contents
 
 - [What's My Purpose?](#whats-my-purpose)
 - [How to Use](#how-to-use)
-  - [Environment Setup](#environment-setup)
-  - [How to Add Photos](#how-to-add-photos)
-  - [List of Scripts](#list-of-scripts)
 - [Technologies](#technologies)
 - [Getting Started (Local Setup)](#getting-started-local-setup)
   - [Run Locally](#run-locally)
 - [How to Contribute](#how-to-contribute)
 
+---
+
 ## What's My Purpose?
 
 This repo's purpose is to hold all of my wood working images. Scripts have been created to automate various tasks. The corresponding [Woodworking Projects Website](https://woodworking-projects.ryan-brock.com/)/[Repo](https://github.com/rbrock44/woodworking-projects)
+
+---
 
 ## How to Use
 
@@ -132,10 +135,14 @@ This repo's purpose is to hold all of my wood working images. Scripts have been 
 - EXAMPLE(S):
   - .\rename-pxl-files.ps1 -DirectoryPath "C:\Users\rbroc\Downloads\Wood"
 
+---
+
 ## Technologies
 
 - ImageMagick
-- Powershell
+- PowerShell
+
+---
 
 ## Getting Started (Local Setup)
 
@@ -146,6 +153,8 @@ This repo's purpose is to hold all of my wood working images. Scripts have been 
 ### Run Locally
 
 Run a script in the appropiate terminal
+
+---
 
 ## How to Contribute
 
