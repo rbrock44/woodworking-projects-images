@@ -1,12 +1,12 @@
-# Move up one directory from /scripts/
-$startPath = Get-Location
-Set-Location ..
+# Resolve paths from the script's own location, not the caller's CWD
+$scriptDir = $PSScriptRoot
+$repoRoot  = Split-Path $PSScriptRoot -Parent
 
 # Define output file in /scripts/ folder
-$outputFile = "$startPath\not_3_by_4.txt"
+$outputFile = Join-Path $scriptDir "not_3_by_4.txt"
 
 # Recursively find all JPG images
-$images = Get-ChildItem -Path . -Filter *.jpg -Recurse
+$images = Get-ChildItem -Path $repoRoot -Filter *.jpg -Recurse
 
 # Initialize an empty list
 $nonMatchingImages = @()

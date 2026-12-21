@@ -1,5 +1,5 @@
 # Read the file containing non-3:4 images
-$inputFile = "not_3_by_4.txt"
+$inputFile = Join-Path $PSScriptRoot "not_3_by_4.txt"
 if (!(Test-Path $inputFile)) {
     Write-Host "Error: File $inputFile not found!"
     exit
