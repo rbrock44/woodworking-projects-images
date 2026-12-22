@@ -1,1 +1,4 @@
 .env.local
+
+scripts/*.json
+scripts/not_3_by_4.txt
