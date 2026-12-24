@@ -42,8 +42,8 @@ if (-not (Test-Path $DirectoryPath)) {
 $files = Get-ChildItem -Path $DirectoryPath -File -Filter "PXL_*.jpg"
 
 foreach ($file in $files) {
-    # Match pattern PXL_YYYYMMDD_HHMMSS###
-    if ($file.BaseName -match '^PXL_(\d{8})_(\d{9})(?:\.MP)?(?:\.\w+)?$') {
+    # Match names starting with PXL_YYYYMMDD_HHMMSS, any ending is fine
+    if ($file.BaseName -match '^PXL_(\d{8})_(\d{6})') {
         $date = $matches[1]
         $time = $matches[2]
         $shortTime = $time.Substring(0, 4)

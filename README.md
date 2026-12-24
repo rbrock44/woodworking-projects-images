@@ -130,7 +130,7 @@ This repo's purpose is to hold all of my wood working images. Scripts have been 
   - .\process-images.ps1
 
 #### rename-pxl-files.ps1
-- When getting the photos off my andriod phone they are in the format *PXL_YYYYMMDD_HHMMSS###.jpg* || *PXL_YYYYMMDD_HHMMSS.MP###.jpg*
+- When getting the photos off my andriod phone they are in the format *PXL_YYYYMMDD_HHMMSS{anything}.jpg*
   - renames all matching formats to *YYYYMMDD_HHMM.jpg*, all images in this repo follow this format
 - EXAMPLE(S):
   - .\rename-pxl-files.ps1 -DirectoryPath "C:\Users\rbroc\Downloads\Wood"
